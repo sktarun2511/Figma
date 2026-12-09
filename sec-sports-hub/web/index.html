@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SEC SPORTS HUB</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<main class="phone">
+  <div class="glow cyan"></div><div class="glow orange"></div>
+
+  <!-- PAGE 1 : WELCOME -->
+  <section id="page1" class="page active">
+    <div class="strip"><img src="sec-banner.png" alt="Saveetha Engineering College"></div>
+    <div class="emblem"><img src="sec-emblem.png" alt="SEC emblem"></div>
+    <h1>SEC SPORTS HUB</h1>
+    <p class="tag">UNITE. COMPETE. CONQUER.</p>
+    <button class="btn bottom" data-go="page2">Register Now</button>
+  </section>
+
+  <!-- PAGE 2 : LIST OF EVENTS -->
+  <section id="page2" class="page">
+    <h2>List of Events</h2>
+    <div class="glass list" id="events"></div>
+    <button class="btn bottom" data-go="page3">Next</button>
+  </section>
+
+  <!-- PAGE 3 : ENTER THE DETAILS -->
+  <section id="page3" class="page">
+    <h2>Enter the Details</h2>
+    <form id="form">
+      <label class="glass field"><b>Name</b><input name="name" placeholder="Enter name" required></label>
+      <label class="glass field"><b>Register number</b><input name="reg" placeholder="Enter register number" required></label>
+      <label class="glass field"><b>Age</b><input name="age" type="number" min="15" max="40" placeholder="Enter age" required></label>
+      <label class="glass field"><b>Department</b><input name="dept" placeholder="Enter department" required></label>
+      <label class="glass field"><b>Gender</b>
+        <select name="gender" required><option value="">Select</option><option>Male</option><option>Female</option><option>Other</option></select></label>
+      <label class="glass field"><b>College Name</b><input name="college" value="Saveetha Engineering College" required></label>
+      <label class="glass field"><b>Event to register</b><input name="event" id="eventField" readonly></label>
+      <button class="btn bottom" type="submit">Register Now</button>
+    </form>
+    <div class="modal" id="thanks"><div class="glass card"><div class="ok">✓</div><h3>Thank you for registering!</h3><p id="thanksText"></p><button class="btn small" id="home">Back to Home</button></div></div>
+  </section>
+</main>
+<script src="app.js"></script></body></html>
